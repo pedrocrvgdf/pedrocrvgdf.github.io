@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.pedrocrvgdf.tresults",
+        "sha256_cert_fingerprints": ["BE:8C:27:EB:63:E5:F8:27:58:F9:1D:CD:91:46:40:B1:D2:CB:E9:E0:76:C3:8C:F1:6C:93:7E:76:C2:6B:CA:76"]
+      }
+    }]
